@@ -159,8 +159,6 @@ The platform uses simulated cybersecurity data only and does not process real st
 
 ### Author
 
-**Gulhan Kutlu**
-
 Cybersecurity master’s graduate focused on AI-assisted security operations, SOC workflow design, incident response, and cybersecurity risk analysis.
 
 This project was developed to demonstrate how AI-assisted workflows can improve alert triage, risk prioritization, incident investigation, and response coordination in cybersecurity operations.
